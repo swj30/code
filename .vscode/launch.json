@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "d:/workspace/c/code",
-      "program": "d:/workspace/c/code/build/Debug/outDebug",
+      "cwd": "d:/workspace/c/code/base",
+      "program": "d:/workspace/c/code/base/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
