@@ -36,7 +36,9 @@
   "C_Cpp_Runner.enableWarnings": true,
   "C_Cpp_Runner.warningsAsError": false,
   "C_Cpp_Runner.compilerArgs": [
-    "-D__USE_MINGW_ANSI_STDIO=1"
+    "-D__USE_MINGW_ANSI_STDIO=1",
+    "-finput-charset=UTF-8",
+    "-fexec-charset=GBK"
   ],
   "C_Cpp_Runner.linkerArgs": [],
   "C_Cpp_Runner.includePaths": [],
