@@ -4,7 +4,7 @@
   字符串
 */
 
-int main()
+int func3()
 {
 
   /*
