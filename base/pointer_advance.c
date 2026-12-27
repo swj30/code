@@ -13,7 +13,7 @@ void swap1(void* p1, void* p2, int len);
 void function1();
 int function2(int num1, int num2);
 
-int main()
+int func2()
 {
   /*
     1. 指针运算
