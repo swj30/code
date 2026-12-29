@@ -17,7 +17,10 @@
         "-std=c11"
       ],
       "options": {
-        "cwd": "${workspaceFolder}"
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PATH": "D:\\dev\\mingw64\\bin;${env:PATH}"
+        }
       },
       "problemMatcher": [
         "$gcc"
@@ -40,7 +43,10 @@
         "-std=c++17"
       ],
       "options": {
-        "cwd": "${workspaceFolder}"
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PATH": "D:\\dev\\mingw64\\bin;${env:PATH}"
+        }
       },
       "problemMatcher": [
         "$gcc"

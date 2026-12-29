@@ -9,7 +9,12 @@
       "args": [],
       "stopAtEntry": false,
       "cwd": "${workspaceFolder}",
-      "environment": [],
+      "environment": [
+        {
+          "name": "PATH",
+          "value": "D:\\dev\\mingw64\\bin;${env:PATH}"
+        }
+      ],
       "externalConsole": true,
       "MIMode": "gdb",
       "miDebuggerPath": "D:/dev/mingw64/bin/gdb.exe",
@@ -30,7 +35,12 @@
       "args": [],
       "stopAtEntry": false,
       "cwd": "${workspaceFolder}",
-      "environment": [],
+      "environment": [
+        {
+          "name": "PATH",
+          "value": "D:\\dev\\mingw64\\bin;${env:PATH}"
+        }
+      ],
       "externalConsole": true,
       "MIMode": "gdb",
       "miDebuggerPath": "D:/dev/mingw64/bin/gdb.exe",
