@@ -14,7 +14,7 @@ struct Hero
 };
 
 
-int main()
+int func5()
 {
 
   struct Hero cao;
