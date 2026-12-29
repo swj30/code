@@ -5,7 +5,7 @@
 */
 
 // 交换两个变量的数据，void类型的指针改造额通用版
-void swap1(void* p1, void* p2, int len);
+void swap1(void *p1, void *p2, int len);
 
 /*
   函数指针声明函数

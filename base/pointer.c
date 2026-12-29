@@ -8,10 +8,10 @@
 void swap(int* p1, int* p2);
 
 // 获取数组中的最大最小值
-void getMaxAndMin(int arr[], int len, int* max, int * min);
+void getMaxAndMin(int arr[], int len, int *max, int *min);
 
 // 获取余数
-int getModResult(int num1, int num2, int* res);
+int getModResult(int num1, int num2, int *res);
 
 // 改个名字，运行有冲突，使用时改回main，
 int func()
@@ -86,7 +86,7 @@ int func()
   3.操作其他函数中的变量
   交换两个变量的值
 */
-void swap(int* p1, int* p2)
+void swap(int *p1, int *p2)
 {
   int temp = *p1;
   *p1 = *p2;
@@ -97,7 +97,7 @@ void swap(int* p1, int* p2)
   4.函数返回多个值
   数组中的最大值和最小值
  */
-void getMaxAndMin(int arr[], int len, int* max, int * min)
+void getMaxAndMin(int arr[], int len, int *max, int *min)
 {
 
   for(int i = 0; i < len; i++)
@@ -122,7 +122,7 @@ void getMaxAndMin(int arr[], int len, int* max, int * min)
   定义一个函数，获取两数的余数
   返回值0：正常，1：不正常
 */
-int getModResult(int num1, int num2, int* res)
+int getModResult(int num1, int num2, int *res)
 {
   if (num2 == 0)
   {
